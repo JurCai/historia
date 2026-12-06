@@ -1,0 +1,110 @@
+{
+  "id": "zhenghe-policy",
+  "version": "1.0.0",
+  "title": "长风万里：郑和远航的五次制度选择",
+  "subtitle": "在船队、国库、朝议与外交之间，没有无需代价的答案",
+  "description": "五幕历史决策均以真实时间节点为起点。玩家选择政策，程序累加四维状态，并按公开规则判定结局。选项是教学性架空设计，不代表历史人物曾面临完全相同的选项。",
+  "initial_state": {
+    "fleet": 5,
+    "finance": 5,
+    "court": 5,
+    "diplomacy": 5
+  },
+  "max_value": 12,
+  "stats": [
+    {"id": "fleet", "name": "船队", "description": "舰船、水手、船匠与远洋组织能力"},
+    {"id": "finance", "name": "国库", "description": "可支持远航与朝政的财政余量"},
+    {"id": "court", "name": "朝议", "description": "朝廷内部对现行政策的支持程度"},
+    {"id": "diplomacy", "name": "外交", "description": "海外联系、互市与跨海域知识积累"}
+  ],
+  "scenes": [
+    {
+      "id": "s1405",
+      "node_ref": "n1405",
+      "year": 1405,
+      "era": "永乐三年",
+      "title": "首航之前",
+      "text": "船队即将从刘家港出发。远洋能力需要投入，但每一次扩张都会与财政和其他朝政目标争夺资源。",
+      "source": "真实节点来源：《明史·郑和传》；《瀛涯胜览》。本幕选项为教学性架空设计。",
+      "options": [
+        {"key": "A", "label": "核验船料，按航线储备", "detail": "优先维护、补给与航海记录", "delta": {"fleet": 2, "finance": -1, "court": 0, "diplomacy": 1}},
+        {"key": "B", "label": "扩大船队，以显国威", "detail": "以更大规模换取外交声势", "delta": {"fleet": 1, "finance": -2, "court": 1, "diplomacy": 2}},
+        {"key": "C", "label": "缩小规模，兼营互市", "detail": "降低投入，以贸易补充收益", "delta": {"fleet": -1, "finance": 2, "court": -1, "diplomacy": 1}}
+      ]
+    },
+    {
+      "id": "s1409",
+      "node_ref": "n1409",
+      "year": 1409,
+      "era": "永乐七年",
+      "title": "锡兰山冲突",
+      "text": "第三次出使途经锡兰山，船队遭遇袭击。军事行动能保护航行，却也可能使远航从外交使命转向高成本威慑。",
+      "source": "真实节点来源：《明史·郑和传》；锡兰山布施碑。本幕选项为教学性架空设计。",
+      "options": [
+        {"key": "A", "label": "护卫还击，事后送归", "detail": "有限使用武力，保留后续往来", "delta": {"fleet": 1, "finance": -1, "court": 1, "diplomacy": 0}},
+        {"key": "B", "label": "留兵驻守，建立威慑", "detail": "以长期驻扎换取航道安全", "delta": {"fleet": -1, "finance": -2, "court": 0, "diplomacy": -1}},
+        {"key": "C", "label": "避让改道，保存船队", "detail": "降低冲突，但削弱当地影响力", "delta": {"fleet": 0, "finance": 1, "court": -1, "diplomacy": -1}}
+      ]
+    },
+    {
+      "id": "s1414",
+      "node_ref": "n1414",
+      "year": 1414,
+      "era": "永乐十二年",
+      "title": "越过印度洋",
+      "text": "船队抵达忽鲁谟斯，并派分遣船队继续西行。更远航线的价值不仅在于朝贡，也在于知识、翻译与互市网络。",
+      "source": "真实节点来源：《明史·郑和传》；《星槎胜览》。本幕选项为教学性架空设计。",
+      "options": [
+        {"key": "A", "label": "设置互市，记录风土", "detail": "投入翻译、档案与长期贸易网络", "delta": {"fleet": 0, "finance": -1, "court": 0, "diplomacy": 2}},
+        {"key": "B", "label": "以贡使往还为先", "detail": "集中资源完成朝廷外交目标", "delta": {"fleet": 0, "finance": 1, "court": 2, "diplomacy": 0}},
+        {"key": "C", "label": "分出船队继续探索", "detail": "承担风险，扩展未知航线", "delta": {"fleet": -1, "finance": -1, "court": -1, "diplomacy": 2}}
+      ]
+    },
+    {
+      "id": "s1421",
+      "node_ref": "n1421",
+      "year": 1421,
+      "era": "永乐十九年",
+      "title": "远航的账单",
+      "text": "北京营建与北征蒙古使财政压力日显。继续派船不再只是航海问题，而是国家资源如何分配的问题。",
+      "source": "真实节点来源：《明史·郑和传》；《明实录·太宗实录》。本幕选项为教学性架空设计。",
+      "options": [
+        {"key": "A", "label": "缩减频次，核算每次支出", "detail": "保留能力，同时控制财政压力", "delta": {"fleet": 0, "finance": 2, "court": 0, "diplomacy": 0}},
+        {"key": "B", "label": "维持频次，保住海外网络", "detail": "以持续投入维持既有声势", "delta": {"fleet": 1, "finance": -2, "court": 0, "diplomacy": 1}},
+        {"key": "C", "label": "暂停一派，优先北防", "detail": "快速释放财政，但损害海上组织", "delta": {"fleet": -2, "finance": 2, "court": 1, "diplomacy": -2}}
+      ]
+    },
+    {
+      "id": "s1424",
+      "node_ref": "n1424",
+      "year": 1424,
+      "era": "永乐二十二年",
+      "title": "新帝即位之后",
+      "text": "永乐帝崩，明仁宗即位。真实历史中远航随即被罢停；在这个决策模型里，你需要明确暂停、制度化还是裁撤分别要付出什么。",
+      "source": "真实节点来源：《明史·仁宗本纪》；《明史·郑和传》。本幕选项为教学性架空设计。",
+      "options": [
+        {"key": "A", "label": "暂停远航，保留船匠与档案", "detail": "节约开支，为未来重启保留能力", "delta": {"fleet": 0, "finance": 2, "court": 1, "diplomacy": -1}},
+        {"key": "B", "label": "定额派船，改为常设制度", "detail": "保持远航，同时接受持续财政负担", "delta": {"fleet": 1, "finance": -2, "court": -1, "diplomacy": 2}},
+        {"key": "C", "label": "裁撤船队，停止海上投入", "detail": "最大化短期财政与朝议收益", "delta": {"fleet": -2, "finance": 2, "court": 1, "diplomacy": -2}}
+      ]
+    }
+  ],
+  "rules": [
+    {"ending": "bankrupt", "when": {"finance": {"lte": 2}}, "explanation": "国库不高于 2：持续投入失去财政支撑。"},
+    {"ending": "scattered", "when": {"fleet": {"lte": 2}}, "explanation": "船队不高于 2：远洋组织能力已经解体。"},
+    {"ending": "institution", "when": {"diplomacy": {"gte": 8}, "fleet": {"gte": 7}, "finance": {"gte": 4}}, "explanation": "外交至少 8、船队至少 7、国库至少 4：远航形成可持续制度。"},
+    {"ending": "exchange", "when": {"diplomacy": {"gte": 8}, "finance": {"gte": 6}}, "explanation": "外交至少 8、国库至少 6：海外网络转向互市与知识交流。"},
+    {"ending": "moratorium", "when": {"finance": {"gte": 8}, "fleet": {"gte": 5}}, "explanation": "国库至少 8、船队至少 5：暂停远航但保留重启能力。"},
+    {"ending": "isolation", "when": {"court": {"gte": 7}, "diplomacy": {"lte": 5}}, "explanation": "朝议至少 7、外交不高于 5：政策转向保守收缩。"}
+  ],
+  "default_ending": "archive",
+  "endings": {
+    "bankrupt": {"title": "国库空虚", "subtitle": "远航被财政压力终止", "description": "海外声势未能转化为可持续制度，庞大的承诺最终受制于资源约束。"},
+    "scattered": {"title": "舰队星散", "subtitle": "组织能力比船只更早消失", "description": "当船匠、水手与档案无法延续，即使日后重新拨款，也难以恢复原有远航能力。"},
+    "institution": {"title": "长风常制", "subtitle": "远航成为可持续的国家制度", "description": "船队、财政与海外网络形成相对平衡，远航不再只依赖某一位皇帝或统帅。"},
+    "exchange": {"title": "海丝新章", "subtitle": "朝贡远航转向互市网络", "description": "规模有所收缩，但贸易、翻译和地理知识成为更持久的资产。"},
+    "moratorium": {"title": "留档待航", "subtitle": "暂停不是彻底遗忘", "description": "朝廷缓解了财政压力，也保存了船匠与档案，为未来保留了重新选择的空间。"},
+    "isolation": {"title": "海禁令下", "subtitle": "朝议转向保守，海外联系萎缩", "description": "短期财政与朝政目标占据上风，远航留下的网络逐渐退潮。"},
+    "archive": {"title": "档案长存", "subtitle": "在扩张与收缩之间留下折中方案", "description": "没有任何目标得到无限满足，但航海知识被保存，成为后续历史推演的起点。"}
+  }
+}
