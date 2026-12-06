@@ -28,8 +28,21 @@ def public_state(session: dict) -> dict:
         "step": session["step"],
         "scene_count": len(CASE["scenes"]),
         "finished": session["finished"],
-        "history": session["history"],
+        "history": public_history(session["history"]),
     }
+
+
+def public_history(history: list[dict]) -> list[dict]:
+    """Keep answer-affecting deltas and intermediate states on the server."""
+    hidden = {"delta", "before", "after", "hypothesis"}
+    return [{key: value for key, value in item.items() if key not in hidden} for item in history]
+
+
+def public_result(result: dict) -> dict:
+    response = json.loads(json.dumps(result, ensure_ascii=False))
+    response["history"] = public_history(response["history"])
+    response["archive"]["history"] = public_history(response["archive"]["history"])
+    return response
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -75,6 +88,7 @@ class Handler(BaseHTTPRequestHandler):
             self._json(200, {
                 "case": {key: CASE[key] for key in ("id", "version", "title", "subtitle", "description")},
                 "stats": CASE["stats"], "scene_count": len(CASE["scenes"]),
+                "scenes": [public_scene(scene) for scene in CASE["scenes"]],
                 "initial_state": CASE["initial_state"], "max_value": CASE["max_value"],
                 "timeline": TIMELINE.public_timeline(), "presets": TIMELINE.presets(), "ai": AI_STATUS,
             })
@@ -101,7 +115,7 @@ class Handler(BaseHTTPRequestHandler):
                     apply_choice(CASE, session, data.get("option"))
                     response = public_state(session)
                     if session["finished"]:
-                        response["result"] = final_result(CASE, session)
+                        response["result"] = public_result(final_result(CASE, session))
                     else:
                         response["scene"] = public_scene(CASE["scenes"][session["step"]])
                 self._json(200, response)
@@ -130,7 +144,7 @@ def main() -> None:
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
-    print("Historia｜史鉴")
+    print("Tidebound Protocol｜潮痕协议")
     print("Mode: offline archive replay" if not AI_STATUS["enabled"] else f"AI: {AI_STATUS['model']}")
     print(f"Open: http://127.0.0.1:{args.port}")
     try:

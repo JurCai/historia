@@ -33,7 +33,7 @@ class OpenAICompatibleProvider:
 
     def __init__(self, model: str, base_url: str, api_key: str, timeout: int = 90):
         if not model or not base_url or not api_key:
-            raise AIUnavailableError("启用 AI 前必须配置 HISTORIA_MODEL、HISTORIA_BASE_URL 和 HISTORIA_API_KEY。")
+            raise AIUnavailableError("启用 AI 前必须配置模型、API 根地址和令牌环境变量。")
         self.model = model
         self.base_url = base_url.rstrip("/")
         self.api_key = api_key
@@ -72,9 +72,9 @@ def provider_from_environment() -> tuple[OfflineProvider | OpenAICompatibleProvi
     if not enabled:
         return OfflineProvider(), {"mode": "offline", "enabled": False, "model": None}
     provider = OpenAICompatibleProvider(
-        model=os.getenv("HISTORIA_MODEL", ""),
-        base_url=os.getenv("HISTORIA_BASE_URL", ""),
-        api_key=os.getenv("HISTORIA_API_KEY", ""),
+        model=os.getenv("HISTORIA_MODEL") or os.getenv("DEEPSEEK_MODEL", "deepseek-chat"),
+        base_url=os.getenv("HISTORIA_BASE_URL") or os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com"),
+        api_key=os.getenv("HISTORIA_API_KEY") or os.getenv("DEEPSEEK_API_KEY", ""),
     )
     # Never return the API key or base URL to the browser.
     return provider, {"mode": provider.name, "enabled": True, "model": provider.model}

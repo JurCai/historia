@@ -98,6 +98,7 @@ def apply_choice(case: dict, session: dict, option_key: str) -> dict:
         "title": scene["title"],
         "option": option_key,
         "label": option["label"],
+        "hypothesis": option.get("hypothesis"),
         "delta": deepcopy(option["delta"]),
         "before": before,
         "after": deepcopy(after),
@@ -140,6 +141,19 @@ def final_result(case: dict, session: dict) -> dict:
         raise DecisionError("五幕选择完成后才能结算。")
     max_total = case["max_value"] * len(case["stats"])
     score = round(sum(session["state"].values()) / max_total * 100)
+    hypothesis = next(
+        (item.get("hypothesis") for item in reversed(session["history"]) if item.get("hypothesis")),
+        None,
+    )
+    mystery = None
+    if "mystery" in case:
+        expected = case["mystery"]["answer"]
+        mystery = {
+            "question": case["mystery"]["question"],
+            "hypothesis": hypothesis,
+            "correct": hypothesis == expected,
+            "explanation": case["mystery"]["explanations"].get(hypothesis, "没有形成可核验的判断。"),
+        }
     result = {
         "score": score,
         "score_explanation": f"四维状态总和 ÷ {max_total} × 100；分数只用于本模型内比较。",
@@ -148,6 +162,8 @@ def final_result(case: dict, session: dict) -> dict:
         "path": "".join(item["option"] for item in session["history"]),
         "history": deepcopy(session["history"]),
     }
+    if mystery is not None:
+        result["mystery"] = mystery
     result["archive"] = {
         "format": "historia-decision-v1",
         "case_id": case["id"],
@@ -159,6 +175,8 @@ def final_result(case: dict, session: dict) -> dict:
         "history": result["history"],
         "ai_involved_in_verdict": False,
     }
+    if mystery is not None:
+        result["archive"]["mystery"] = deepcopy(mystery)
     result["archive"]["replay_fingerprint"] = hashlib.sha256(
         json.dumps(result["archive"], ensure_ascii=False, sort_keys=True).encode("utf-8")
     ).hexdigest()
@@ -192,6 +210,7 @@ def enumerate_paths(case: dict) -> dict:
             history_entry = {
                 "scene_id": scene["id"], "year": scene["year"], "title": scene["title"],
                 "option": option["key"], "label": option["label"],
+                "hypothesis": option.get("hypothesis"),
                 "delta": deepcopy(option["delta"]), "before": before, "after": deepcopy(after),
                 "source": scene["source"],
             }

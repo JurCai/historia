@@ -1,110 +1,94 @@
 {
-  "id": "zhenghe-policy",
+  "id": "tidebound-signal",
   "version": "1.0.0",
-  "title": "长风万里：郑和远航的五次制度选择",
-  "subtitle": "在船队、国库、朝议与外交之间，没有无需代价的答案",
-  "description": "五幕历史决策均以真实时间节点为起点。玩家选择政策，程序累加四维状态，并按公开规则判定结局。选项是教学性架空设计，不代表历史人物曾面临完全相同的选项。",
-  "initial_state": {
-    "fleet": 5,
-    "finance": 5,
-    "court": 5,
-    "diplomacy": 5
-  },
+  "title": "潮痕协议：雾港停电事件",
+  "subtitle": "五次判断，决定你能带回多少真相",
+  "description": "近未来的雾港在一场异常潮汐后失去全部航标。你是临时调查官，需要在燃料、船员、信任和线索之间做取舍，找出谁在伪造求救信号。世界观、角色与规则均为原创虚构设定。",
+  "initial_state": {"crew": 5, "fuel": 5, "trust": 5, "clue": 5},
   "max_value": 12,
   "stats": [
-    {"id": "fleet", "name": "船队", "description": "舰船、水手、船匠与远洋组织能力"},
-    {"id": "finance", "name": "国库", "description": "可支持远航与朝政的财政余量"},
-    {"id": "court", "name": "朝议", "description": "朝廷内部对现行政策的支持程度"},
-    {"id": "diplomacy", "name": "外交", "description": "海外联系、互市与跨海域知识积累"}
+    {"id": "crew", "name": "船员", "description": "可执行调查、救援与夜航任务的人手"},
+    {"id": "fuel", "name": "燃料", "description": "维持船队、信标和备用电台的能源储备"},
+    {"id": "trust", "name": "信任", "description": "雾港居民与调查队之间愿意共享信息的程度"},
+    {"id": "clue", "name": "线索", "description": "能够互相印证信号来源的有效证据"}
   ],
   "scenes": [
     {
-      "id": "s1405",
-      "node_ref": "n1405",
-      "year": 1405,
-      "era": "永乐三年",
-      "title": "首航之前",
-      "text": "船队即将从刘家港出发。远洋能力需要投入，但每一次扩张都会与财政和其他朝政目标争夺资源。",
-      "source": "真实节点来源：《明史·郑和传》；《瀛涯胜览》。本幕选项为教学性架空设计。",
+      "id": "c01", "node_ref": "log-01", "year": 2091, "era": "潮历 01", "title": "雾港断讯",
+      "text": "凌晨三点，港外三座航标同时熄灭。无线电里只剩一段重复的求救脉冲，频率却来自港内旧货栈。你只有一夜时间决定先查什么。",
+      "source": "原创设定：《雾港航务日志》卷一。此案所有人物、地点和事件均为虚构。",
       "options": [
-        {"key": "A", "label": "核验船料，按航线储备", "detail": "优先维护、补给与航海记录", "delta": {"fleet": 2, "finance": -1, "court": 0, "diplomacy": 1}},
-        {"key": "B", "label": "扩大船队，以显国威", "detail": "以更大规模换取外交声势", "delta": {"fleet": 1, "finance": -2, "court": 1, "diplomacy": 2}},
-        {"key": "C", "label": "缩小规模，兼营互市", "detail": "降低投入，以贸易补充收益", "delta": {"fleet": -1, "finance": 2, "court": -1, "diplomacy": 1}}
+        {"key": "A", "label": "抄录潮汐台账", "detail": "先核对脉冲出现时的潮位与航线记录", "delta": {"crew": 0, "fuel": -1, "trust": 1, "clue": 2}},
+        {"key": "B", "label": "派快艇追信号", "detail": "立刻出港，争取在信号消失前锁定位置", "delta": {"crew": 1, "fuel": -2, "trust": 0, "clue": 1}},
+        {"key": "C", "label": "封锁旧货栈", "detail": "先控制现场，避免证物被人带走", "delta": {"crew": -1, "fuel": 2, "trust": -1, "clue": 1}}
       ]
     },
     {
-      "id": "s1409",
-      "node_ref": "n1409",
-      "year": 1409,
-      "era": "永乐七年",
-      "title": "锡兰山冲突",
-      "text": "第三次出使途经锡兰山，船队遭遇袭击。军事行动能保护航行，却也可能使远航从外交使命转向高成本威慑。",
-      "source": "真实节点来源：《明史·郑和传》；锡兰山布施碑。本幕选项为教学性架空设计。",
+      "id": "c02", "node_ref": "log-02", "year": 2092, "era": "潮历 02", "title": "灯塔失联",
+      "text": "外海的北岬灯塔没有回应。值守员留下半杯冷茶和一张被盐水浸透的维修单，备用电台却在不断发送新的坐标。",
+      "source": "原创设定：《北岬灯塔维修单》与调查队现场记录。",
       "options": [
-        {"key": "A", "label": "护卫还击，事后送归", "detail": "有限使用武力，保留后续往来", "delta": {"fleet": 1, "finance": -1, "court": 1, "diplomacy": 0}},
-        {"key": "B", "label": "留兵驻守，建立威慑", "detail": "以长期驻扎换取航道安全", "delta": {"fleet": -1, "finance": -2, "court": 0, "diplomacy": -1}},
-        {"key": "C", "label": "避让改道，保存船队", "detail": "降低冲突，但削弱当地影响力", "delta": {"fleet": 0, "finance": 1, "court": -1, "diplomacy": -1}}
+        {"key": "A", "label": "登塔检修", "detail": "带人登上北岬，确认灯塔是故障还是被人为关闭", "delta": {"crew": 1, "fuel": -1, "trust": 1, "clue": 1}},
+        {"key": "B", "label": "接管备用电台", "detail": "截取坐标流，暂时放弃实地搜塔", "delta": {"crew": 0, "fuel": -2, "trust": 2, "clue": 1}},
+        {"key": "C", "label": "守住内港", "detail": "不再追逐外海信号，先保护居民和燃料仓", "delta": {"crew": -1, "fuel": 1, "trust": -1, "clue": 0}}
       ]
     },
     {
-      "id": "s1414",
-      "node_ref": "n1414",
-      "year": 1414,
-      "era": "永乐十二年",
-      "title": "越过印度洋",
-      "text": "船队抵达忽鲁谟斯，并派分遣船队继续西行。更远航线的价值不仅在于朝贡，也在于知识、翻译与互市网络。",
-      "source": "真实节点来源：《明史·郑和传》；《星槎胜览》。本幕选项为教学性架空设计。",
+      "id": "c03", "node_ref": "log-03", "year": 2093, "era": "潮历 03", "title": "逆向潮痕",
+      "text": "一张匿名航图把所有坐标连成逆潮线。它与旧航线重合，却少了一处关键的潮汐闸门。有人希望你相信这是一条安全路线。",
+      "source": "原创设定：《匿名航图》证物编号 M-17。图上标记不等于已验证事实。",
       "options": [
-        {"key": "A", "label": "设置互市，记录风土", "detail": "投入翻译、档案与长期贸易网络", "delta": {"fleet": 0, "finance": -1, "court": 0, "diplomacy": 2}},
-        {"key": "B", "label": "以贡使往还为先", "detail": "集中资源完成朝廷外交目标", "delta": {"fleet": 0, "finance": 1, "court": 2, "diplomacy": 0}},
-        {"key": "C", "label": "分出船队继续探索", "detail": "承担风险，扩展未知航线", "delta": {"fleet": -1, "finance": -1, "court": -1, "diplomacy": 2}}
+        {"key": "A", "label": "沿旧航线回溯", "detail": "把匿名航图与历史潮汐记录逐格比对", "delta": {"crew": 0, "fuel": -1, "trust": 0, "clue": 2}},
+        {"key": "B", "label": "公开广播求证", "detail": "让居民提供各自看到的灯光与船影", "delta": {"crew": 1, "fuel": 0, "trust": 2, "clue": 0}},
+        {"key": "C", "label": "相信匿名航图", "detail": "按图出发，抢在对手之前抵达潮汐闸门", "delta": {"crew": -1, "fuel": 1, "trust": -2, "clue": 2}}
       ]
     },
     {
-      "id": "s1421",
-      "node_ref": "n1421",
-      "year": 1421,
-      "era": "永乐十九年",
-      "title": "远航的账单",
-      "text": "北京营建与北征蒙古使财政压力日显。继续派船不再只是航海问题，而是国家资源如何分配的问题。",
-      "source": "真实节点来源：《明史·郑和传》；《明实录·太宗实录》。本幕选项为教学性架空设计。",
+      "id": "c04", "node_ref": "log-04", "year": 2094, "era": "潮历 04", "title": "夜航者",
+      "text": "一艘没有登记信标的小船在禁航区出现。船上的人声称自己只是送药，却携带一块与旧货栈相同型号的脉冲芯片。",
+      "source": "原创设定：《禁航区目击记录》与脉冲芯片鉴定单。",
       "options": [
-        {"key": "A", "label": "缩减频次，核算每次支出", "detail": "保留能力，同时控制财政压力", "delta": {"fleet": 0, "finance": 2, "court": 0, "diplomacy": 0}},
-        {"key": "B", "label": "维持频次，保住海外网络", "detail": "以持续投入维持既有声势", "delta": {"fleet": 1, "finance": -2, "court": 0, "diplomacy": 1}},
-        {"key": "C", "label": "暂停一派，优先北防", "detail": "快速释放财政，但损害海上组织", "delta": {"fleet": -2, "finance": 2, "court": 1, "diplomacy": -2}}
+        {"key": "A", "label": "交换坐标", "detail": "用已掌握的一段潮位记录换取芯片来源", "delta": {"crew": 0, "fuel": -1, "trust": 1, "clue": 2}},
+        {"key": "B", "label": "设伏扣留", "detail": "直接控制船只和人员，防止证物再次转移", "delta": {"crew": 1, "fuel": -2, "trust": -1, "clue": 1}},
+        {"key": "C", "label": "放行跟踪", "detail": "保留对方警觉，让巡逻艇沿信号尾迹跟随", "delta": {"crew": -1, "fuel": 2, "trust": 1, "clue": 0}}
       ]
     },
     {
-      "id": "s1424",
-      "node_ref": "n1424",
-      "year": 1424,
-      "era": "永乐二十二年",
-      "title": "新帝即位之后",
-      "text": "永乐帝崩，明仁宗即位。真实历史中远航随即被罢停；在这个决策模型里，你需要明确暂停、制度化还是裁撤分别要付出什么。",
-      "source": "真实节点来源：《明史·仁宗本纪》；《明史·郑和传》。本幕选项为教学性架空设计。",
+      "id": "c05", "node_ref": "log-05", "year": 2095, "era": "潮历 05", "title": "最后一束光",
+      "text": "三处设备都曾接触求救脉冲：北岬灯塔、旧货栈中继台、外海无登记小船。港务回放显示灯塔只接收校验包，小船信标在脉冲时段没有发射记录；同一时段，港内网络却出现一段未认证的本地数据。请选择最符合证据的信号源。",
+      "source": "原创设定：《潮汐机房终局记录》。结局由本地规则引擎判定。",
       "options": [
-        {"key": "A", "label": "暂停远航，保留船匠与档案", "detail": "节约开支，为未来重启保留能力", "delta": {"fleet": 0, "finance": 2, "court": 1, "diplomacy": -1}},
-        {"key": "B", "label": "定额派船，改为常设制度", "detail": "保持远航，同时接受持续财政负担", "delta": {"fleet": 1, "finance": -2, "court": -1, "diplomacy": 2}},
-        {"key": "C", "label": "裁撤船队，停止海上投入", "detail": "最大化短期财政与朝议收益", "delta": {"fleet": -2, "finance": 2, "court": 1, "diplomacy": -2}}
+        {"key": "A", "label": "北岬灯塔", "detail": "判断灯塔在失联后自行发出了伪造脉冲", "hypothesis": "north_lighthouse", "delta": {"crew": -1, "fuel": -2, "trust": 2, "clue": 1}},
+        {"key": "B", "label": "旧货栈中继台", "detail": "判断维护台被用于向本地网络注入伪造脉冲", "hypothesis": "warehouse_relay", "delta": {"crew": 0, "fuel": 1, "trust": 0, "clue": 2}},
+        {"key": "C", "label": "外海无登记小船", "detail": "判断小船从港外发射脉冲并伪装成求救信号", "hypothesis": "unregistered_boat", "delta": {"crew": -2, "fuel": 2, "trust": 1, "clue": -1}}
       ]
     }
   ],
   "rules": [
-    {"ending": "bankrupt", "when": {"finance": {"lte": 2}}, "explanation": "国库不高于 2：持续投入失去财政支撑。"},
-    {"ending": "scattered", "when": {"fleet": {"lte": 2}}, "explanation": "船队不高于 2：远洋组织能力已经解体。"},
-    {"ending": "institution", "when": {"diplomacy": {"gte": 8}, "fleet": {"gte": 7}, "finance": {"gte": 4}}, "explanation": "外交至少 8、船队至少 7、国库至少 4：远航形成可持续制度。"},
-    {"ending": "exchange", "when": {"diplomacy": {"gte": 8}, "finance": {"gte": 6}}, "explanation": "外交至少 8、国库至少 6：海外网络转向互市与知识交流。"},
-    {"ending": "moratorium", "when": {"finance": {"gte": 8}, "fleet": {"gte": 5}}, "explanation": "国库至少 8、船队至少 5：暂停远航但保留重启能力。"},
-    {"ending": "isolation", "when": {"court": {"gte": 7}, "diplomacy": {"lte": 5}}, "explanation": "朝议至少 7、外交不高于 5：政策转向保守收缩。"}
+    {"ending": "fuel_empty", "when": {"fuel": {"lte": 2}}, "explanation": "燃料不高于 2：调查队无法维持船只与信标，证据被迫中断。"},
+    {"ending": "crew_lost", "when": {"crew": {"lte": 2}}, "explanation": "船员不高于 2：执行调查的队伍已经失去协作能力。"},
+    {"ending": "lockdown", "when": {"trust": {"gte": 7}, "clue": {"lte": 5}}, "explanation": "信任至少 7、线索不高于 5：港口暂时团结，却决定封存未完成的证据。"},
+    {"ending": "truth_recovered", "when": {"clue": {"gte": 9}, "trust": {"gte": 8}, "fuel": {"gte": 4}}, "explanation": "线索至少 9、信任至少 8、燃料至少 4：证据链完整且足以公开复核。"},
+    {"ending": "route_restored", "when": {"clue": {"gte": 8}, "fuel": {"gte": 6}}, "explanation": "线索至少 8、燃料至少 6：航标系统恢复，但调查结论仍留有空白。"},
+    {"ending": "hold_position", "when": {"fuel": {"gte": 8}, "crew": {"gte": 3}}, "explanation": "燃料至少 8、船员至少 3：调查队选择守住雾港，等待新的验证机会。"}
   ],
-  "default_ending": "archive",
+  "default_ending": "evidence_archive",
+  "mystery": {
+    "question": "根据五幕中收集到的记录，伪造求救脉冲从哪里注入？",
+    "answer": "warehouse_relay",
+    "explanations": {
+      "north_lighthouse": "北岬灯塔的日志只有接收校验包，没有对应时段的发射记录。",
+      "warehouse_relay": "潮位台账、脉冲芯片和本地维护记录彼此吻合。港务回放显示，伪造脉冲由旧货栈中继台注入。",
+      "unregistered_boat": "外海小船的信标在脉冲时段没有发射记录，芯片型号也只能证明它接收过信号。"
+    }
+  },
   "endings": {
-    "bankrupt": {"title": "国库空虚", "subtitle": "远航被财政压力终止", "description": "海外声势未能转化为可持续制度，庞大的承诺最终受制于资源约束。"},
-    "scattered": {"title": "舰队星散", "subtitle": "组织能力比船只更早消失", "description": "当船匠、水手与档案无法延续，即使日后重新拨款，也难以恢复原有远航能力。"},
-    "institution": {"title": "长风常制", "subtitle": "远航成为可持续的国家制度", "description": "船队、财政与海外网络形成相对平衡，远航不再只依赖某一位皇帝或统帅。"},
-    "exchange": {"title": "海丝新章", "subtitle": "朝贡远航转向互市网络", "description": "规模有所收缩，但贸易、翻译和地理知识成为更持久的资产。"},
-    "moratorium": {"title": "留档待航", "subtitle": "暂停不是彻底遗忘", "description": "朝廷缓解了财政压力，也保存了船匠与档案，为未来保留了重新选择的空间。"},
-    "isolation": {"title": "海禁令下", "subtitle": "朝议转向保守，海外联系萎缩", "description": "短期财政与朝政目标占据上风，远航留下的网络逐渐退潮。"},
-    "archive": {"title": "档案长存", "subtitle": "在扩张与收缩之间留下折中方案", "description": "没有任何目标得到无限满足，但航海知识被保存，成为后续历史推演的起点。"}
+    "fuel_empty": {"title": "燃料归零", "subtitle": "信号还在，船已经停下", "description": "调查队耗尽了能够继续追查的能源。你保住了港口，却没能把最后一段证据带回。"},
+    "crew_lost": {"title": "船员离散", "subtitle": "没有人能独自完成验证", "description": "连续的高风险判断让队伍失去协作。每个人都保留一部分真相，却没人能把它们拼起来。"},
+    "truth_recovered": {"title": "真相复原", "subtitle": "证据终于能够彼此指认", "description": "你没有追求最快的答案，而是保住了足够的燃料与信任，让每一条关键线索都能被复核。"},
+    "route_restored": {"title": "航线重启", "subtitle": "灯亮了，疑问还没有消失", "description": "航标重新工作，雾港恢复了基本秩序。关于伪造信号的幕后原因，还需要下一轮调查。"},
+    "hold_position": {"title": "守住雾港", "subtitle": "等待也是一种判断", "description": "你保存了人手和资源，没有贸然宣布结论。港口安全了，但真正的答案暂时没有公开。"},
+    "lockdown": {"title": "封港静默", "subtitle": "团结先于真相", "description": "居民愿意听从你的安排，却不再愿意交换未经证实的信息。雾港获得秩序，也失去了线索流动。"},
+    "evidence_archive": {"title": "证据留存", "subtitle": "没有结论，也留下了下一次调查的入口", "description": "你没有满足任何单一目标，但保住了足够的记录。未来有人重新打开档案时，仍能从你的路径开始。"}
   }
 }

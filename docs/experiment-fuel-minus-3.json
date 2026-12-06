@@ -1,0 +1,1940 @@
+{
+  "project": "Tidebound Protocol",
+  "case_id": "tidebound-signal",
+  "case_version": "1.0.0",
+  "experiment": {
+    "scene": "c05",
+    "option": "B",
+    "stat": "fuel",
+    "value": -3,
+    "original_delta": 1,
+    "experiment_delta": -2
+  },
+  "baseline": {
+    "total": 243,
+    "counts": {
+      "fuel_empty": 83,
+      "crew_lost": 51,
+      "truth_recovered": 17,
+      "route_restored": 27,
+      "hold_position": 2,
+      "lockdown": 1,
+      "evidence_archive": 62
+    }
+  },
+  "experiment_result": {
+    "total": 243,
+    "counts": {
+      "fuel_empty": 114,
+      "crew_lost": 51,
+      "truth_recovered": 8,
+      "route_restored": 9,
+      "hold_position": 2,
+      "lockdown": 1,
+      "evidence_archive": 58
+    }
+  },
+  "count_differences": {
+    "fuel_empty": {
+      "baseline": 83,
+      "experiment": 114,
+      "difference": 31
+    },
+    "crew_lost": {
+      "baseline": 51,
+      "experiment": 51,
+      "difference": 0
+    },
+    "truth_recovered": {
+      "baseline": 17,
+      "experiment": 8,
+      "difference": -9
+    },
+    "route_restored": {
+      "baseline": 27,
+      "experiment": 9,
+      "difference": -18
+    },
+    "hold_position": {
+      "baseline": 2,
+      "experiment": 2,
+      "difference": 0
+    },
+    "lockdown": {
+      "baseline": 1,
+      "experiment": 1,
+      "difference": 0
+    },
+    "evidence_archive": {
+      "baseline": 62,
+      "experiment": 58,
+      "difference": -4
+    }
+  },
+  "changed_paths": [
+    {
+      "path": "AAAAB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 2,
+          "trust": 8,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 0,
+          "trust": 8,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "AAABB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 1,
+          "trust": 6,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 0,
+          "trust": 6,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "AAACB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 5,
+          "fuel": 5,
+          "trust": 8,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 2,
+          "trust": 8,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "AABAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 7,
+          "fuel": 3,
+          "trust": 10,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 0,
+          "trust": 10,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "AABBB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 8,
+          "fuel": 2,
+          "trust": 8,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 8,
+          "fuel": 0,
+          "trust": 8,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "AABCB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 6,
+          "fuel": 6,
+          "trust": 10,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 6,
+          "fuel": 3,
+          "trust": 10,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "AACAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 4,
+          "trust": 6,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 1,
+          "trust": 6,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "AACBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 6,
+          "fuel": 3,
+          "trust": 4,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 0,
+          "trust": 4,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "AACCB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 4,
+          "fuel": 7,
+          "trust": 6,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 4,
+          "trust": 6,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ABAAB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 1,
+          "trust": 9,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 0,
+          "trust": 9,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ABABB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 1,
+          "trust": 7,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 0,
+          "trust": 7,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ABACB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 4,
+          "fuel": 4,
+          "trust": 9,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 4,
+          "fuel": 1,
+          "trust": 9,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ABBAB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 2,
+          "trust": 11,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 0,
+          "trust": 11,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ABBBB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 1,
+          "trust": 9,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 0,
+          "trust": 9,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "ABBCB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 5,
+          "fuel": 5,
+          "trust": 11,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 2,
+          "trust": 11,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "ABCAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 3,
+          "trust": 7,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 4,
+          "fuel": 0,
+          "trust": 7,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ABCBB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 2,
+          "trust": 5,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 0,
+          "trust": 5,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ABCCB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 6,
+          "trust": 7,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 3,
+          "fuel": 3,
+          "trust": 7,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ACAAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 4,
+          "trust": 6,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 4,
+          "fuel": 1,
+          "trust": 6,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ACABB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 3,
+          "trust": 4,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 0,
+          "trust": 4,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ACACB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 7,
+          "trust": 6,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 3,
+          "fuel": 4,
+          "trust": 6,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "ACBAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 5,
+          "fuel": 5,
+          "trust": 8,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 2,
+          "trust": 8,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "ACBBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 6,
+          "fuel": 4,
+          "trust": 6,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 1,
+          "trust": 6,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "ACBCB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 4,
+          "fuel": 8,
+          "trust": 8,
+          "clue": 9
+        }
+      },
+      "experiment": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 4,
+          "fuel": 5,
+          "trust": 8,
+          "clue": 9
+        }
+      }
+    },
+    {
+      "path": "ACCAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 6,
+          "trust": 4,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 3,
+          "fuel": 3,
+          "trust": 4,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ACCBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 5,
+          "trust": 2,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 4,
+          "fuel": 2,
+          "trust": 2,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "ACCCB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "crew_lost",
+        "state": {
+          "crew": 2,
+          "fuel": 9,
+          "trust": 4,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "crew_lost",
+        "state": {
+          "crew": 2,
+          "fuel": 6,
+          "trust": 4,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "BAAAB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 1,
+          "trust": 7,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 0,
+          "trust": 7,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "BAABB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 8,
+          "fuel": 1,
+          "trust": 5,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 8,
+          "fuel": 0,
+          "trust": 5,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "BAACB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 6,
+          "fuel": 4,
+          "trust": 7,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 1,
+          "trust": 7,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "BABAB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 8,
+          "fuel": 2,
+          "trust": 9,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 8,
+          "fuel": 0,
+          "trust": 9,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "BABBB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 9,
+          "fuel": 1,
+          "trust": 7,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 9,
+          "fuel": 0,
+          "trust": 7,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "BABCB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 7,
+          "fuel": 5,
+          "trust": 9,
+          "clue": 9
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 2,
+          "trust": 9,
+          "clue": 9
+        }
+      }
+    },
+    {
+      "path": "BACAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 6,
+          "fuel": 3,
+          "trust": 5,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 0,
+          "trust": 5,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "BACBB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 2,
+          "trust": 3,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 0,
+          "trust": 3,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "BACCB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 5,
+          "fuel": 6,
+          "trust": 5,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 3,
+          "trust": 5,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "BBAAB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 1,
+          "trust": 8,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 0,
+          "trust": 8,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "BBABB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 1,
+          "trust": 6,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 0,
+          "trust": 6,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "BBACB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 3,
+          "trust": 8,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 0,
+          "trust": 8,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "BBBAB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 1,
+          "trust": 10,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 0,
+          "trust": 10,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "BBBBB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 8,
+          "fuel": 1,
+          "trust": 8,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 8,
+          "fuel": 0,
+          "trust": 8,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "BBBCB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 6,
+          "fuel": 4,
+          "trust": 10,
+          "clue": 9
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 1,
+          "trust": 10,
+          "clue": 9
+        }
+      }
+    },
+    {
+      "path": "BBCAB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 2,
+          "trust": 6,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 0,
+          "trust": 6,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "BBCBB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 1,
+          "trust": 4,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 0,
+          "trust": 4,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "BBCCB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 5,
+          "trust": 6,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 4,
+          "fuel": 2,
+          "trust": 6,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "BCAAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 3,
+          "trust": 5,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 0,
+          "trust": 5,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "BCABB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 2,
+          "trust": 3,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 0,
+          "trust": 3,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "BCACB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 4,
+          "fuel": 6,
+          "trust": 5,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 3,
+          "trust": 5,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "BCBAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 6,
+          "fuel": 4,
+          "trust": 7,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 1,
+          "trust": 7,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "BCBBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 7,
+          "fuel": 3,
+          "trust": 5,
+          "clue": 9
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 0,
+          "trust": 5,
+          "clue": 9
+        }
+      }
+    },
+    {
+      "path": "BCBCB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 5,
+          "fuel": 7,
+          "trust": 7,
+          "clue": 8
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 4,
+          "trust": 7,
+          "clue": 8
+        }
+      }
+    },
+    {
+      "path": "BCCAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 5,
+          "trust": 3,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 4,
+          "fuel": 2,
+          "trust": 3,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "BCCBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 4,
+          "trust": 1,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 1,
+          "trust": 1,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "BCCCB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 8,
+          "trust": 3,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 3,
+          "fuel": 5,
+          "trust": 3,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "CAAAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 5,
+          "trust": 6,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 2,
+          "trust": 6,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "CAABB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 6,
+          "fuel": 4,
+          "trust": 4,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 1,
+          "trust": 4,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "CAACB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 4,
+          "fuel": 8,
+          "trust": 6,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 5,
+          "trust": 6,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "CABAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 6,
+          "fuel": 6,
+          "trust": 8,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 6,
+          "fuel": 3,
+          "trust": 8,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "CABBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 7,
+          "fuel": 5,
+          "trust": 6,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 7,
+          "fuel": 2,
+          "trust": 6,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "CABCB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 5,
+          "fuel": 9,
+          "trust": 8,
+          "clue": 9
+        }
+      },
+      "experiment": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 5,
+          "fuel": 6,
+          "trust": 8,
+          "clue": 9
+        }
+      }
+    },
+    {
+      "path": "CACAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 4,
+          "fuel": 7,
+          "trust": 4,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 4,
+          "trust": 4,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "CACBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 5,
+          "fuel": 6,
+          "trust": 2,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 3,
+          "trust": 2,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "CACCB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 10,
+          "trust": 4,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 7,
+          "trust": 4,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "CBAAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 4,
+          "trust": 7,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 4,
+          "fuel": 1,
+          "trust": 7,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "CBABB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 3,
+          "trust": 5,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 0,
+          "trust": 5,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "CBACB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 7,
+          "trust": 7,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 3,
+          "fuel": 4,
+          "trust": 7,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "CBBAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 5,
+          "fuel": 5,
+          "trust": 9,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 5,
+          "fuel": 2,
+          "trust": 9,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "CBBBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 6,
+          "fuel": 4,
+          "trust": 7,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 6,
+          "fuel": 1,
+          "trust": 7,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "CBBCB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 4,
+          "fuel": 8,
+          "trust": 9,
+          "clue": 9
+        }
+      },
+      "experiment": {
+        "ending_id": "truth_recovered",
+        "state": {
+          "crew": 4,
+          "fuel": 5,
+          "trust": 9,
+          "clue": 9
+        }
+      }
+    },
+    {
+      "path": "CBCAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 6,
+          "trust": 5,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 3,
+          "fuel": 3,
+          "trust": 5,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "CBCBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 5,
+          "trust": 3,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "fuel_empty",
+        "state": {
+          "crew": 4,
+          "fuel": 2,
+          "trust": 3,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "CBCCB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "crew_lost",
+        "state": {
+          "crew": 2,
+          "fuel": 9,
+          "trust": 5,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "crew_lost",
+        "state": {
+          "crew": 2,
+          "fuel": 6,
+          "trust": 5,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "CCAAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 7,
+          "trust": 4,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 3,
+          "fuel": 4,
+          "trust": 4,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "CCABB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 4,
+          "fuel": 6,
+          "trust": 2,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 3,
+          "trust": 2,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "CCACB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "crew_lost",
+        "state": {
+          "crew": 2,
+          "fuel": 10,
+          "trust": 4,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "crew_lost",
+        "state": {
+          "crew": 2,
+          "fuel": 7,
+          "trust": 4,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "CCBAB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 4,
+          "fuel": 8,
+          "trust": 6,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 4,
+          "fuel": 5,
+          "trust": 6,
+          "clue": 10
+        }
+      }
+    },
+    {
+      "path": "CCBBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 5,
+          "fuel": 7,
+          "trust": 4,
+          "clue": 9
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 5,
+          "fuel": 4,
+          "trust": 4,
+          "clue": 9
+        }
+      }
+    },
+    {
+      "path": "CCBCB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 11,
+          "trust": 6,
+          "clue": 8
+        }
+      },
+      "experiment": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 8,
+          "trust": 6,
+          "clue": 8
+        }
+      }
+    },
+    {
+      "path": "CCCAB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "crew_lost",
+        "state": {
+          "crew": 2,
+          "fuel": 9,
+          "trust": 2,
+          "clue": 12
+        }
+      },
+      "experiment": {
+        "ending_id": "crew_lost",
+        "state": {
+          "crew": 2,
+          "fuel": 6,
+          "trust": 2,
+          "clue": 12
+        }
+      }
+    },
+    {
+      "path": "CCCBB",
+      "ending_changed": true,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "route_restored",
+        "state": {
+          "crew": 3,
+          "fuel": 8,
+          "trust": 0,
+          "clue": 11
+        }
+      },
+      "experiment": {
+        "ending_id": "evidence_archive",
+        "state": {
+          "crew": 3,
+          "fuel": 5,
+          "trust": 0,
+          "clue": 11
+        }
+      }
+    },
+    {
+      "path": "CCCCB",
+      "ending_changed": false,
+      "state_changed": true,
+      "baseline": {
+        "ending_id": "crew_lost",
+        "state": {
+          "crew": 1,
+          "fuel": 12,
+          "trust": 2,
+          "clue": 10
+        }
+      },
+      "experiment": {
+        "ending_id": "crew_lost",
+        "state": {
+          "crew": 1,
+          "fuel": 9,
+          "trust": 2,
+          "clue": 10
+        }
+      }
+    }
+  ],
+  "changed_path_count": 81
+}

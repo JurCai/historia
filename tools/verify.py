@@ -32,14 +32,14 @@ def main() -> None:
             "fingerprint": result["replay_fingerprint"],
         })
     try:
-        timeline.replay("n1424", "未命中存档的自动测试输入")
+        timeline.replay("log-02", "未命中存档的自动测试输入")
     except AIUnavailableError:
         fail_closed = True
     else:
         fail_closed = False
 
     report = {
-        "project": "Historia", "case_version": case["version"],
+        "project": "Tidebound Protocol", "case_id": case["id"], "case_version": case["version"],
         "decision": decision, "timeline_replays": replays,
         "uncached_input_fails_closed": fail_closed,
     }
@@ -47,13 +47,13 @@ def main() -> None:
     assert len(replays) == 2 and all(item["cached"] for item in replays)
     assert fail_closed
 
-    print("Historia offline verification")
+    print("Tidebound Protocol offline verification")
     print(f"Decision paths: {decision['total']}")
     for ending, count in decision["counts"].items():
         title = case["endings"][ending]["title"]
         print(f"  {ending:<12} {count:>3}  {count / 243 * 100:>6.2f}%  {title}")
     for replay in replays:
-        print(f"  archive={replay['world_title']} cached={replay['cached']} events={replay['events']} flagged={replay['warnings']}/6")
+        print(f"  archive={replay['world_title']} cached={replay['cached']} events={replay['events']} flagged={replay['warnings']}/{len(timeline.timeline['nodes']) - 1}")
     print(f"Uncached input fails closed: {fail_closed}")
     print("PASS: all offline verification checks passed")
 

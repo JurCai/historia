@@ -15,8 +15,8 @@ TIMELINE_PATH = ROOT / "data" / "timeline.json"
 RUNS_DIR = ROOT / "runs"
 PROMPT_DIR = ROOT / "prompts"
 
-NUMBER_CLAIM = re.compile(r"[零〇一二三四五六七八九十百千万亿]+(?:余|多)?(?:艘|人|名|位|两)")
-SPECIFIC_CLAIM = re.compile(r"尚书|侍郎|大学士|谥号|追赠|袭爵|镇守|皇太后旨意")
+NUMBER_CLAIM = re.compile(r"(?:[0-9]+|[零〇一二三四五六七八九十百千万亿]+)(?:余|多)?(?:座|艘|人|名|位|次|台|公里|分钟|小时)")
+SPECIFIC_CLAIM = re.compile(r"(?:序列号|设备编号|协议编号|校验码)\s*[:：]?\s*[A-Z0-9-]{3,}")
 
 
 def load_prompt(name: str) -> str:
@@ -70,12 +70,12 @@ def audit_text(text: str) -> list[dict]:
     if numbers:
         warnings.append({
             "code": "specific_quantity",
-            "message": "含精确数量表达（" + "、".join(numbers[:4]) + "），需要原始史料佐证。",
+            "message": "含精确数值表达（" + "、".join(numbers[:4]) + "），需要回到案卷与设备记录核对。",
         })
     if SPECIFIC_CLAIM.search(text):
         warnings.append({
-            "code": "specific_appointment",
-            "message": "含具体官职、任免或封赠陈述；即使称谓符合时代，也不代表事件真实。",
+            "code": "specific_identifier",
+            "message": "含具体设备编号或协议标识，需要与原始记录比对。",
         })
     return warnings
 
@@ -150,10 +150,16 @@ class TimelineService:
         archive["replay_fingerprint"] = cache_fingerprint(
             archive["timeline_id"], node_id, user_text, system, user
         )
-        archive["provenance_note"] = (
-            "这是 AI 生成档案的离线复现，不是新发现的历史事实。风险标记由确定性文本规则产生，"
-            "只能提示需要核查，不能自动证明真假。"
-        )
+        if archive.get("model") == "offline-authored-demo":
+            archive["provenance_note"] = (
+                "这是项目内预置的离线演示文本，不是运行时模型生成，也不是现实世界事实。"
+                "风险标记由确定性文本规则产生，只能提示需要人工核对案卷。"
+            )
+        else:
+            archive["provenance_note"] = (
+                "这是原创虚构设定中的模型推演档案，不是现实世界事实。风险标记由确定性文本规则产生，"
+                "只能提示需要人工核对案卷，不能自动证明推演成立。"
+            )
         return archive
 
     def _archive_generated(self, node_id: str, user_text: str, system: str, user: str, generated: dict) -> dict:
