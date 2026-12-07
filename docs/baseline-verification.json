@@ -139,7 +139,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -288,7 +288,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -437,7 +437,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -586,7 +586,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -735,7 +735,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -884,7 +884,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -1033,7 +1033,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -1182,7 +1182,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -1331,7 +1331,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -1480,7 +1480,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -1629,7 +1629,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -1778,7 +1778,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -1927,7 +1927,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -2076,7 +2076,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -2225,7 +2225,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -2374,7 +2374,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -2523,7 +2523,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -2672,7 +2672,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -2767,7 +2767,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -2821,7 +2821,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -2916,7 +2916,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -2970,7 +2970,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -3065,7 +3065,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -3119,7 +3119,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -3214,7 +3214,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -3268,7 +3268,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -3363,7 +3363,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -3417,7 +3417,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -3512,7 +3512,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -3566,7 +3566,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -3661,7 +3661,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -3715,7 +3715,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -3810,7 +3810,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -3864,7 +3864,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -3959,7 +3959,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -4013,7 +4013,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -4162,7 +4162,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -4311,7 +4311,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -4460,7 +4460,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -4609,7 +4609,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -4758,7 +4758,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -4907,7 +4907,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -5056,7 +5056,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -5205,7 +5205,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -5354,7 +5354,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -5503,7 +5503,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -5652,7 +5652,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -5801,7 +5801,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -5950,7 +5950,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -6099,7 +6099,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -6248,7 +6248,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -6397,7 +6397,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -6546,7 +6546,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -6695,7 +6695,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -6790,7 +6790,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -6844,7 +6844,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -6939,7 +6939,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -6993,7 +6993,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -7088,7 +7088,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -7142,7 +7142,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -7237,7 +7237,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -7291,7 +7291,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -7386,7 +7386,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -7440,7 +7440,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -7535,7 +7535,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -7589,7 +7589,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -7684,7 +7684,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -7738,7 +7738,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -7833,7 +7833,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -7887,7 +7887,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -7982,7 +7982,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -8036,7 +8036,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -8185,7 +8185,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -8334,7 +8334,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -8483,7 +8483,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -8632,7 +8632,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -8781,7 +8781,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -8930,7 +8930,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -9079,7 +9079,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -9228,7 +9228,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -9377,7 +9377,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -9526,7 +9526,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -9675,7 +9675,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -9824,7 +9824,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -9973,7 +9973,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -10122,7 +10122,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -10271,7 +10271,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -10420,7 +10420,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -10569,7 +10569,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -10718,7 +10718,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -10813,7 +10813,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -10867,7 +10867,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -10962,7 +10962,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -11016,7 +11016,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -11111,7 +11111,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -11165,7 +11165,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -11260,7 +11260,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -11314,7 +11314,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -11409,7 +11409,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -11463,7 +11463,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -11558,7 +11558,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -11612,7 +11612,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -11707,7 +11707,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -11761,7 +11761,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -11856,7 +11856,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -11910,7 +11910,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -12005,7 +12005,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -12059,7 +12059,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -12208,7 +12208,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -12357,7 +12357,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -12506,7 +12506,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -12655,7 +12655,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -12804,7 +12804,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -12953,7 +12953,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -13102,7 +13102,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -13251,7 +13251,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -13400,7 +13400,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -13549,7 +13549,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -13698,7 +13698,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -13847,7 +13847,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -13996,7 +13996,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -14145,7 +14145,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -14294,7 +14294,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -14443,7 +14443,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -14592,7 +14592,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -14741,7 +14741,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -14836,7 +14836,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -14890,7 +14890,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -14985,7 +14985,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -15039,7 +15039,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -15134,7 +15134,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -15188,7 +15188,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -15283,7 +15283,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -15337,7 +15337,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -15432,7 +15432,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -15486,7 +15486,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -15581,7 +15581,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -15635,7 +15635,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -15730,7 +15730,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -15784,7 +15784,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -15879,7 +15879,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -15933,7 +15933,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -16028,7 +16028,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -16082,7 +16082,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -16231,7 +16231,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -16380,7 +16380,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -16529,7 +16529,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -16678,7 +16678,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -16827,7 +16827,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -16976,7 +16976,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -17125,7 +17125,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -17274,7 +17274,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -17423,7 +17423,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -17572,7 +17572,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -17721,7 +17721,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -17870,7 +17870,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -18019,7 +18019,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -18168,7 +18168,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -18317,7 +18317,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -18466,7 +18466,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -18615,7 +18615,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -18764,7 +18764,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -18859,7 +18859,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -18913,7 +18913,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -19008,7 +19008,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -19062,7 +19062,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -19157,7 +19157,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -19211,7 +19211,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -19306,7 +19306,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -19360,7 +19360,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -19455,7 +19455,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -19509,7 +19509,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -19604,7 +19604,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -19658,7 +19658,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -19753,7 +19753,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -19807,7 +19807,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -19902,7 +19902,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -19956,7 +19956,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -20051,7 +20051,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -20105,7 +20105,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -20254,7 +20254,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -20403,7 +20403,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -20552,7 +20552,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -20701,7 +20701,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -20850,7 +20850,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -20999,7 +20999,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -21148,7 +21148,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -21297,7 +21297,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -21446,7 +21446,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -21595,7 +21595,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -21744,7 +21744,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -21893,7 +21893,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -22042,7 +22042,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -22191,7 +22191,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -22340,7 +22340,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -22489,7 +22489,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -22638,7 +22638,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -22787,7 +22787,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -22882,7 +22882,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -22936,7 +22936,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -23031,7 +23031,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -23085,7 +23085,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -23180,7 +23180,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -23234,7 +23234,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -23329,7 +23329,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -23383,7 +23383,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -23478,7 +23478,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -23532,7 +23532,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -23627,7 +23627,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -23681,7 +23681,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -23776,7 +23776,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -23830,7 +23830,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -23925,7 +23925,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -23979,7 +23979,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -24074,7 +24074,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -24128,7 +24128,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -24277,7 +24277,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -24426,7 +24426,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -24575,7 +24575,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -24724,7 +24724,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -24873,7 +24873,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -25022,7 +25022,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -25171,7 +25171,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -25320,7 +25320,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -25469,7 +25469,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -25618,7 +25618,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -25767,7 +25767,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -25916,7 +25916,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -26065,7 +26065,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -26214,7 +26214,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -26363,7 +26363,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -26512,7 +26512,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -26661,7 +26661,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -26810,7 +26810,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -26905,7 +26905,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -26959,7 +26959,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -27054,7 +27054,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -27108,7 +27108,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -27203,7 +27203,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -27257,7 +27257,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -27352,7 +27352,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -27406,7 +27406,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -27501,7 +27501,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -27555,7 +27555,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -27650,7 +27650,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -27704,7 +27704,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -27799,7 +27799,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -27853,7 +27853,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -27948,7 +27948,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -28002,7 +28002,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -28097,7 +28097,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -28151,7 +28151,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -28300,7 +28300,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -28449,7 +28449,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -28598,7 +28598,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -28747,7 +28747,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -28896,7 +28896,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -29045,7 +29045,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -29194,7 +29194,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -29343,7 +29343,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -29492,7 +29492,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -29641,7 +29641,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -29790,7 +29790,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -29939,7 +29939,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -30088,7 +30088,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -30237,7 +30237,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -30386,7 +30386,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -30535,7 +30535,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -30684,7 +30684,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -30833,7 +30833,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -30928,7 +30928,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -30982,7 +30982,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -31077,7 +31077,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -31131,7 +31131,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -31226,7 +31226,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -31280,7 +31280,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -31375,7 +31375,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -31429,7 +31429,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -31524,7 +31524,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -31578,7 +31578,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -31673,7 +31673,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -31727,7 +31727,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -31822,7 +31822,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -31876,7 +31876,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -31971,7 +31971,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -32025,7 +32025,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -32120,7 +32120,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -32174,7 +32174,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -32323,7 +32323,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -32472,7 +32472,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -32621,7 +32621,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -32770,7 +32770,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -32919,7 +32919,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -33068,7 +33068,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -33217,7 +33217,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -33366,7 +33366,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -33515,7 +33515,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -33664,7 +33664,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -33813,7 +33813,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -33962,7 +33962,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -34111,7 +34111,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -34260,7 +34260,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -34409,7 +34409,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -34558,7 +34558,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -34707,7 +34707,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -34856,7 +34856,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -34951,7 +34951,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -35005,7 +35005,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -35100,7 +35100,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -35154,7 +35154,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -35249,7 +35249,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -35303,7 +35303,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -35398,7 +35398,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -35452,7 +35452,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -35547,7 +35547,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -35601,7 +35601,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -35696,7 +35696,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -35750,7 +35750,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -35845,7 +35845,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -35899,7 +35899,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "A",
-            "label": "北岬灯塔",
+            "label": "北岬灯塔：带队复核",
             "hypothesis": "north_lighthouse",
             "delta": {
               "crew": -1,
@@ -35994,7 +35994,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -36048,7 +36048,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "B",
-            "label": "旧货栈中继台",
+            "label": "旧货栈中继台：调取日志",
             "hypothesis": "warehouse_relay",
             "delta": {
               "crew": 0,
@@ -36143,7 +36143,7 @@
             "year": 2093,
             "title": "逆向潮痕",
             "option": "C",
-            "label": "相信匿名航图",
+            "label": "顺潮试航验证航图",
             "hypothesis": null,
             "delta": {
               "crew": -1,
@@ -36197,7 +36197,7 @@
             "year": 2095,
             "title": "最后一束光",
             "option": "C",
-            "label": "外海无登记小船",
+            "label": "外海小船：追击截停",
             "hypothesis": "unregistered_boat",
             "delta": {
               "crew": -2,
@@ -36229,14 +36229,14 @@
       "cached": true,
       "events": 5,
       "warnings": 0,
-      "fingerprint": "5aba43978e4f629f32e10df6393e8d737797b68724704b8e326caa7831957a60"
+      "fingerprint": "b3902b1aebae801deed2fbd8fb2080ce693c719990dbad6a6e820b73340ccfbb"
     },
     {
       "world_title": "公开潮痕",
       "cached": true,
       "events": 5,
-      "warnings": 2,
-      "fingerprint": "3488ed92414746562e4bcd44338f00cde0686b3a5fac15622b5b9a83908dbeef"
+      "warnings": 3,
+      "fingerprint": "3cc8d165527bc0ad6d1743535b31ce93307f77084df84edd73486dce9257eaa9"
     }
   ],
   "uncached_input_fails_closed": true

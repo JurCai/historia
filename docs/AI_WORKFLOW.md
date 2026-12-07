@@ -23,7 +23,7 @@
 
 ```text
 python -m unittest discover -v
-32 项测试通过
+35 项测试通过
 
 python tools/verify.py
 243 条决策路径，七种结局均可达，离线案卷均命中，未命中请求失败关闭

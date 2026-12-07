@@ -43,7 +43,7 @@ python tools/verify.py --output docs/baseline-verification.json
 python tools/compare_experiment.py --scene c05 --option B --stat fuel --value -3 --output docs/experiment-fuel-minus-3.json
 ```
 
-当前验收包含 32 项标准库测试。决策引擎枚举全部 `3^5 = 243` 条路径，逐路径对拍实时运行，并确认七种结局均可达。参数实验只修改内存副本，正式案件 JSON 不发生变化。
+当前验收包含 35 项标准库测试。决策引擎枚举全部 `3^5 = 243` 条路径，逐路径对拍实时运行，并确认七种结局均可达。参数实验只修改内存副本，正式案件 JSON 不发生变化。
 
 ## 令牌与可选 AI
 
