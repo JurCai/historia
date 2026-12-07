@@ -1,8 +1,10 @@
 import os
+import json
 import unittest
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
-from app.ai_provider import OfflineProvider, OpenAICompatibleProvider, provider_from_environment
+from app.ai_provider import OfflineProvider, OpenAICompatibleProvider, provider_from_environment, provider_from_settings
+from server import configure_ai
 
 
 class AIProviderConfigurationTests(unittest.TestCase):
@@ -33,6 +35,44 @@ class AIProviderConfigurationTests(unittest.TestCase):
         with patch.dict(os.environ, {"HISTORIA_AI_ENABLED": "1"}, clear=True):
             with self.assertRaisesRegex(RuntimeError, "令牌环境变量"):
                 provider_from_environment()
+
+    def test_browser_settings_can_switch_back_to_offline(self):
+        provider, status = provider_from_settings(enabled=True, api_key="test-token")
+        self.assertIsInstance(provider, OpenAICompatibleProvider)
+        self.assertTrue(status["enabled"])
+        provider, status = provider_from_settings(enabled=False)
+        self.assertIsInstance(provider, OfflineProvider)
+        self.assertFalse(status["enabled"])
+
+    def test_runtime_configuration_never_returns_credentials(self):
+        try:
+            result = configure_ai({"enabled": True, "api_key": "private-test-token"})
+            self.assertTrue(result["ai"]["enabled"])
+            self.assertNotIn("private-test-token", str(result))
+            self.assertNotIn("base_url", result["ai"])
+        finally:
+            configure_ai({"enabled": False})
+
+    def test_runtime_configuration_rejects_non_boolean_enabled_flag(self):
+        with self.assertRaisesRegex(ValueError, "通信状态"):
+            configure_ai({"enabled": "false"})
+
+    def test_deepseek_timeline_response_is_parsed(self):
+        content = json.dumps({"world_title": "港灯再亮", "downstream": []}, ensure_ascii=False)
+        response = MagicMock()
+        response.__enter__.return_value.read.return_value = json.dumps({
+            "choices": [{"message": {"content": content}}]
+        }).encode("utf-8")
+        provider = OpenAICompatibleProvider("deepseek-chat", "https://api.deepseek.com", "test-token")
+
+        with patch("app.ai_provider.request.urlopen", return_value=response) as urlopen:
+            result = provider.generate_timeline(system="system prompt", user="user prompt")
+
+        self.assertEqual(result["world_title"], "港灯再亮")
+        request = urlopen.call_args.args[0]
+        self.assertEqual(request.full_url, "https://api.deepseek.com/chat/completions")
+        self.assertEqual(json.loads(request.data)["max_tokens"], 1600)
+        self.assertEqual(request.get_header("Authorization"), "Bearer test-token")
 
 
 if __name__ == "__main__":

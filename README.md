@@ -43,7 +43,7 @@ python tools/verify.py --output docs/baseline-verification.json
 python tools/compare_experiment.py --scene c05 --option B --stat fuel --value -3 --output docs/experiment-fuel-minus-3.json
 ```
 
-当前验收包含 28 项标准库测试。决策引擎枚举全部 `3^5 = 243` 条路径，逐路径对拍实时运行，并确认七种结局均可达。参数实验只修改内存副本，正式案件 JSON 不发生变化。
+当前验收包含 32 项标准库测试。决策引擎枚举全部 `3^5 = 243` 条路径，逐路径对拍实时运行，并确认七种结局均可达。参数实验只修改内存副本，正式案件 JSON 不发生变化。
 
 ## 令牌与可选 AI
 
@@ -80,4 +80,6 @@ docs/                      架构、实验、展示和简历材料
 ## 个人贡献边界
 
 本项目使用上游训练营的开源方法和部分工程思路，许可与来源见 [NOTICE.md](NOTICE.md)。本项目新增或重组了原创调查世界、案件数据、状态与结局设计、证据假设校验、AI 配置适配、离线案卷、前端体验、实验工具、自动化测试和展示文档。项目不把上游示例、模型存档或风险规则描述成现实事实。
+
+
 

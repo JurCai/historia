@@ -8,7 +8,7 @@ from pathlib import Path
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from app.ai_provider import AIResponseError, AIUnavailableError, provider_from_environment
+from app.ai_provider import AIResponseError, AIUnavailableError, provider_from_environment, provider_from_settings
 from app.decision import DecisionError, apply_choice, final_result, load_case, new_session, public_scene
 from app.timeline import TimelineService
 
@@ -18,6 +18,7 @@ PROVIDER, AI_STATUS = provider_from_environment()
 TIMELINE = TimelineService(PROVIDER)
 SESSIONS = {}
 SESSION_LOCK = threading.Lock()
+AI_CONFIG_LOCK = threading.Lock()
 LOG = logging.getLogger("historia")
 
 
@@ -43,6 +44,40 @@ def public_result(result: dict) -> dict:
     response["history"] = public_history(response["history"])
     response["archive"]["history"] = public_history(response["archive"]["history"])
     return response
+
+
+def configure_ai(settings: dict) -> dict:
+    enabled = settings.get("enabled", False)
+    if not isinstance(enabled, bool):
+        raise ValueError("通信状态无效。")
+    api_key = settings.get("api_key", "")
+    model = settings.get("model", "deepseek-chat")
+    if not isinstance(api_key, str) or not isinstance(model, str):
+        raise ValueError("令牌和模型名称必须是文本。")
+    if len(api_key) > 512 or len(model) > 128:
+        raise ValueError("模型配置长度无效。")
+    provider, status = provider_from_settings(
+        enabled=enabled,
+        api_key=api_key.strip(),
+        model=model.strip() or "deepseek-chat",
+    )
+    new_timeline = TimelineService(provider)
+    global PROVIDER, AI_STATUS, TIMELINE
+    with AI_CONFIG_LOCK:
+        PROVIDER = provider
+        AI_STATUS = status
+        TIMELINE = new_timeline
+    return {"ok": True, "ai": status}
+
+
+def test_ai_connection() -> dict:
+    with AI_CONFIG_LOCK:
+        provider = PROVIDER
+        status = AI_STATUS
+    if not status["enabled"] or not hasattr(provider, "test_connection"):
+        raise AIUnavailableError("请先连接 DeepSeek。")
+    provider.test_connection()
+    return {"ok": True, "ai": status}
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -97,6 +132,13 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:  # noqa: N802 - stdlib handler API
         try:
+            if self.path == "/api/ai/config":
+                response = configure_ai(self._read_json())
+                self._json(200, response)
+                return
+            if self.path == "/api/ai/test":
+                self._json(200, test_ai_connection())
+                return
             if self.path == "/api/decision/start":
                 session = new_session(CASE)
                 with SESSION_LOCK:
@@ -129,7 +171,7 @@ class Handler(BaseHTTPRequestHandler):
         except (DecisionError, ValueError, json.JSONDecodeError) as exc:
             self._json(400, {"error": str(exc)})
         except (AIUnavailableError, AIResponseError) as exc:
-            self._json(503, {"error": str(exc), "offline_fallback": "请选择页面中的存档原话。"})
+            self._json(503, {"error": str(exc), "offline_fallback": "可以连接叙事终端，或选择一份预置案卷。"})
         except Exception:
             LOG.exception("Unhandled request error")
             self._json(500, {"error": "服务器内部错误；请查看本地终端日志。"})

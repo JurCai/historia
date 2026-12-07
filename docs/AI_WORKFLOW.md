@@ -23,7 +23,7 @@
 
 ```text
 python -m unittest discover -v
-28 项测试通过
+32 项测试通过
 
 python tools/verify.py
 243 条决策路径，七种结局均可达，离线案卷均命中，未命中请求失败关闭
@@ -44,3 +44,5 @@ python tools/compare_experiment.py --scene c05 --option B --stat fuel --value -3
 ## 仍未完成
 
 真实模型端到端调用尚未使用个人令牌验证。离线游戏、离线案卷、配置边界和错误处理已经覆盖。后续若启用真实接口，应单独记录模型、耗时、费用、失败率和输出质量，不把一次成功请求写成生产能力。
+
+
