@@ -47,7 +47,9 @@ python tools/compare_experiment.py --scene c05 --option B --stat fuel --value -3
 
 ## 令牌与可选 AI
 
-项目提供 DeepSeek OpenAI 兼容接口作为真实模型示例。默认不调用模型。需要验证真实模型时，在当前 PowerShell 进程设置环境变量：
+项目默认离线运行。需要生成新的分歧案卷时，可以在“通信终端”选择 DeepSeek 或 ChatGPT，填入对应服务的 API 密钥并连接。密钥只发送给本机 Python 服务，并保存在服务进程内存中。DeepSeek 默认模型为 `deepseek-chat`，ChatGPT 选项使用 OpenAI API 的 `gpt-4o-mini`。
+
+也可以在启动前配置环境变量。DeepSeek 示例：
 
 ```powershell
 $env:HISTORIA_AI_ENABLED = "1"
@@ -56,7 +58,16 @@ $env:DEEPSEEK_MODEL = "deepseek-chat"
 python server.py
 ```
 
-也可以使用通用变量 `HISTORIA_MODEL`、`HISTORIA_BASE_URL`、`HISTORIA_API_KEY` 覆盖默认值。DeepSeek 默认地址是 `https://api.deepseek.com`。令牌只由本地 Python 服务读取，不进入浏览器响应，不写入项目文件，也不要放进截图或 Git。
+ChatGPT 示例：
+
+```powershell
+$env:HISTORIA_AI_ENABLED = "1"
+$env:HISTORIA_PROVIDER = "openai"
+$env:OPENAI_API_KEY = "粘贴你自己的 OpenAI API 密钥"
+python server.py
+```
+
+通用变量 `HISTORIA_MODEL`、`HISTORIA_BASE_URL`、`HISTORIA_API_KEY` 可以覆盖服务商默认项。令牌只由本地 Python 服务读取，不进入浏览器响应，不写入项目文件，也不要放进截图或 Git。
 
 没有令牌时，页面仍可完整游玩，分歧案卷使用项目内的原创离线演示存档。未命中存档的请求会失败关闭，不会伪造模型结果。
 
