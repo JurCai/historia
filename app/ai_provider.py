@@ -109,22 +109,38 @@ class OpenAICompatibleProvider:
 
 
 def provider_from_settings(
-    *, enabled: bool, api_key: str = "", model: str = "deepseek-chat",
-    base_url: str = "https://api.deepseek.com",
+    *, enabled: bool, api_key: str = "", model: str | None = None,
+    base_url: str | None = None, provider: str = "deepseek",
 ) -> tuple[OfflineProvider | OpenAICompatibleProvider, dict]:
     if not enabled:
         return OfflineProvider(), {"mode": "offline", "enabled": False, "model": None}
-    provider = OpenAICompatibleProvider(model=model, base_url=base_url, api_key=api_key)
-    return provider, {"mode": provider.name, "enabled": True, "model": provider.model}
+    defaults = {
+        "deepseek": ("deepseek-chat", "https://api.deepseek.com"),
+        "openai": ("gpt-4o-mini", "https://api.openai.com/v1"),
+    }
+    if provider not in defaults:
+        raise ValueError("请选择 DeepSeek 或 ChatGPT。")
+    default_model, default_base_url = defaults[provider]
+    client = OpenAICompatibleProvider(
+        model=model or default_model,
+        base_url=base_url or default_base_url,
+        api_key=api_key,
+    )
+    return client, {"mode": client.name, "enabled": True, "model": client.model}
 
 
 def provider_from_environment() -> tuple[OfflineProvider | OpenAICompatibleProvider, dict]:
     enabled = os.getenv("HISTORIA_AI_ENABLED", "0") == "1"
     if not enabled:
         return OfflineProvider(), {"mode": "offline", "enabled": False, "model": None}
+    provider_name = os.getenv("HISTORIA_PROVIDER") or os.getenv("AI_PROVIDER", "deepseek")
+    api_key = os.getenv("HISTORIA_API_KEY") or os.getenv(
+        "OPENAI_API_KEY" if provider_name == "openai" else "DEEPSEEK_API_KEY", ""
+    )
     return provider_from_settings(
         enabled=True,
-        model=os.getenv("HISTORIA_MODEL") or os.getenv("DEEPSEEK_MODEL", "deepseek-chat"),
-        base_url=os.getenv("HISTORIA_BASE_URL") or os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com"),
-        api_key=os.getenv("HISTORIA_API_KEY") or os.getenv("DEEPSEEK_API_KEY", ""),
+        provider=provider_name,
+        model=os.getenv("HISTORIA_MODEL") or os.getenv("DEEPSEEK_MODEL"),
+        base_url=os.getenv("HISTORIA_BASE_URL") or os.getenv("DEEPSEEK_BASE_URL"),
+        api_key=api_key,
     )

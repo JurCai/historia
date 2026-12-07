@@ -31,6 +31,19 @@ class AIProviderConfigurationTests(unittest.TestCase):
         self.assertNotIn("test-token", str(status))
         self.assertNotIn("base_url", status)
 
+    def test_openai_environment_uses_openai_key_and_endpoint(self):
+        env = {
+            "HISTORIA_AI_ENABLED": "1",
+            "HISTORIA_PROVIDER": "openai",
+            "OPENAI_API_KEY": "openai-test-token",
+        }
+        with patch.dict(os.environ, env, clear=True):
+            provider, status = provider_from_environment()
+        self.assertEqual(provider.base_url, "https://api.openai.com/v1")
+        self.assertEqual(provider.model, "gpt-4o-mini")
+        self.assertEqual(provider.api_key, "openai-test-token")
+        self.assertNotIn("openai-test-token", str(status))
+
     def test_enabling_ai_without_token_fails_clearly(self):
         with patch.dict(os.environ, {"HISTORIA_AI_ENABLED": "1"}, clear=True):
             with self.assertRaisesRegex(RuntimeError, "令牌环境变量"):
@@ -43,6 +56,18 @@ class AIProviderConfigurationTests(unittest.TestCase):
         provider, status = provider_from_settings(enabled=False)
         self.assertIsInstance(provider, OfflineProvider)
         self.assertFalse(status["enabled"])
+
+    def test_browser_settings_can_select_chatgpt_api(self):
+        provider, status = provider_from_settings(
+            enabled=True, api_key="test-token", provider="openai"
+        )
+        self.assertEqual(provider.base_url, "https://api.openai.com/v1")
+        self.assertEqual(provider.model, "gpt-4o-mini")
+        self.assertEqual(status["model"], "gpt-4o-mini")
+
+    def test_browser_settings_reject_unknown_provider(self):
+        with self.assertRaisesRegex(ValueError, "请选择 DeepSeek 或 ChatGPT"):
+            provider_from_settings(enabled=True, api_key="test-token", provider="other")
 
     def test_runtime_configuration_never_returns_credentials(self):
         try:

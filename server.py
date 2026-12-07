@@ -51,15 +51,17 @@ def configure_ai(settings: dict) -> dict:
     if not isinstance(enabled, bool):
         raise ValueError("通信状态无效。")
     api_key = settings.get("api_key", "")
-    model = settings.get("model", "deepseek-chat")
-    if not isinstance(api_key, str) or not isinstance(model, str):
-        raise ValueError("令牌和模型名称必须是文本。")
-    if len(api_key) > 512 or len(model) > 128:
+    model = settings.get("model", "")
+    provider = settings.get("provider", "deepseek")
+    if not isinstance(api_key, str) or not isinstance(model, str) or not isinstance(provider, str):
+        raise ValueError("服务商、令牌和模型名称必须是文本。")
+    if len(api_key) > 512 or len(model) > 128 or len(provider) > 32:
         raise ValueError("模型配置长度无效。")
     provider, status = provider_from_settings(
         enabled=enabled,
         api_key=api_key.strip(),
-        model=model.strip() or "deepseek-chat",
+        model=model.strip() or None,
+        provider=provider.strip().lower() or "deepseek",
     )
     new_timeline = TimelineService(provider)
     global PROVIDER, AI_STATUS, TIMELINE
@@ -75,7 +77,7 @@ def test_ai_connection() -> dict:
         provider = PROVIDER
         status = AI_STATUS
     if not status["enabled"] or not hasattr(provider, "test_connection"):
-        raise AIUnavailableError("请先连接 DeepSeek。")
+        raise AIUnavailableError("请先连接叙事服务。")
     provider.test_connection()
     return {"ok": True, "ai": status}
 
