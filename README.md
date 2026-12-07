@@ -55,8 +55,6 @@
 | --- | --- |
 | ![潮痕协议游戏首页](assets/screenshots/home.png) | ![五幕调查与证据判断结算](assets/screenshots/result.png) |
 
-需要向他人演示时，可以直接按照 [三分钟展示脚本](docs/SHOWCASE_SCRIPT.md) 进行。
-
 ## 开始调查
 
 只需要 **Python 3.10+**，不需要安装第三方依赖，也不需要 API Key。
