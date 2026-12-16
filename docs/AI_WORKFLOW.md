@@ -14,9 +14,9 @@
 
 - 设计“潮痕协议：雾港停电事件”的世界观和案卷结构；
 - 重新设计五幕场景、四项状态、七种结局和终局证据假设；
-- 将假设判断纳入服务端确定性结算，并在浏览器隐藏答案映射；
+- 将假设判断纳入确定性结算；静态发布版的规则和答案公开在浏览器端；
 - 重写时间线数据、提示词、离线演示案卷和前端展示文案；
-- 增加 DeepSeek 兼容环境变量、离线优先和失败关闭说明；
+- 增加浏览器直连 DeepSeek / OpenAI、离线优先和失败关闭说明；
 - 更新路径枚举、参数对照、结构校验、缓存身份与配置测试。
 
 ### 验收结果
@@ -28,6 +28,9 @@ python -m unittest discover -v
 python tools/verify.py
 243 条决策路径，七种结局均可达，离线案卷均命中，未命中请求失败关闭
 
+node tools/verify_static.cjs
+静态运行时 243 条路径与 Python 报告一致，两份预置案卷命中
+
 python tools/compare_experiment.py --scene c05 --option B --stat fuel --value -3 --output docs/experiment-fuel-minus-3.json
 基线与实验组各 243 条路径，变化路径和结局分布已写入 JSON
 ```
@@ -36,8 +39,8 @@ python tools/compare_experiment.py --scene c05 --option B --stat fuel --value -3
 
 - 检查 `data/decision_case.json` 与 `data/timeline.json` 只包含原创虚构设定；
 - 检查 `runs/` 只包含原创虚构案卷，不含历史示例或上游生成文本；
-- 检查最终假设答案不出现在 `public_scene()` 的浏览器响应中；
-- 检查 `/api/health` 和 `/api/bootstrap` 不返回令牌或 API 地址；
+- 检查静态版公开规则与答案的边界说明；
+- 检查令牌只在页面内存保存，静态版不经过项目服务器；
 - 检查参数实验先深拷贝案件，正式数据对象和 JSON 文件保持不变；
 - 检查 README、NOTICE、简历表述公开上游方法来源，不声称与训练营完全无关。
 

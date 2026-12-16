@@ -4,7 +4,7 @@
 
 > 近未来，雾港的航标在异常潮汐后全部熄灭。你作为临时调查官，需要在船员、燃料、信任与线索之间做出取舍，并找出伪造求救脉冲的来源。
 
-`中文单机网页` · `五幕调查` · `七种状态结局` · `243 条选择路径` · `完全离线可玩`
+`中文静态网页` · `五幕调查` · `七种状态结局` · `243 条选择路径` · `完全离线可玩`
 
 ![潮痕协议游戏首页](assets/screenshots/home.png)
 
@@ -57,26 +57,22 @@
 
 ## 开始调查
 
-只需要 **Python 3.10+**，不需要安装第三方依赖，也不需要 API Key。
+可直接通过 GitHub Pages 打开游玩，也可以在本地启动静态文件服务。游戏主体与两份预置案卷完全离线，不需要安装第三方依赖或 API Key。
 
 ```powershell
 Set-Location "D:\pi\historia"
-python server.py
+python -m http.server 8080
 ```
 
-然后在浏览器打开：
+然后在浏览器打开 `http://127.0.0.1:8080/`。也可以直接双击 `index.html` 开始调查；浏览器安全策略可能限制本地文件读取，遇到案卷无法载入时请使用上面的静态服务方式。
 
-```text
-http://127.0.0.1:8866
-```
-
-点击“开始调查”即可游玩。停止本地服务时，在终端按 `Ctrl+C`。
+停止本地服务时，在终端按 `Ctrl+C`。仓库推送到 `main` 分支后，GitHub Actions 会将项目根目录发布到 GitHub Pages；首次需在仓库 `Settings → Pages` 将构建来源设为 `GitHub Actions`。
 
 ## 关于 AI 与离线模式
 
 - **不联网也能完整游玩**：五幕调查、全部状态结局、证据判断和预置案卷都可离线使用。
 - **AI 不会决定你的结局**：状态与证据判断由确定的本地规则完成，不会由模型临时生成答案。
-- **AI 只负责可选的分歧叙述**：连接 DeepSeek 或 ChatGPT 后，可以生成新的分歧案卷；未配置密钥时自动使用原创离线存档。
+- **AI 只负责可选的分歧叙述**：连接 DeepSeek 或 OpenAI 后，可以生成新的分歧案卷；未配置密钥时仍可复现原创离线存档。令牌只在页面内存中保存，并由浏览器直接发送到所选服务商。
 - **每次结果都可以追溯**：判定档案保留选择路径、状态变化、判断依据与指纹，方便复盘。
 
 <details>
@@ -87,10 +83,11 @@ http://127.0.0.1:8866
 ```powershell
 python -m unittest discover -v
 python tools/verify.py --output docs/baseline-verification.json
+node tools/verify_static.cjs
 python tools/compare_experiment.py --scene c05 --option B --stat fuel --value -3 --output docs/experiment-fuel-minus-3.json
 ```
 
-当前验收包含 **35 项标准库测试**。决策引擎枚举全部 `3^5 = 243` 条路径，逐路径对拍实时运行，并确认七种结局均可达。参数实验只修改内存副本，不会改写正式案件 JSON。
+当前验收包含 **35 项标准库测试**。静态运行时另将全部 `3^5 = 243` 条路径与 Python 验证报告逐项对拍，并检查两份离线案卷与未命中时的失败关闭行为。参数实验只修改内存副本，不会改写正式案件 JSON。
 
 ### 技术资料
 
@@ -99,7 +96,7 @@ python tools/compare_experiment.py --scene c05 --option B --stat fuel --value -3
 - [参数实验与数值对照](docs/EXPERIMENTS.md)
 - [DeepSeek / ChatGPT 配置](docs/AI_PROVIDER.md)
 
-项目默认只监听 `127.0.0.1`。API 密钥只由本机 Python 服务读取，不写入项目文件；未命中预置存档的请求会失败关闭，不会伪造模型结果。
+静态版会把游戏数据、确定性判定规则和终局答案发送到浏览器，访客可通过开发者工具查看。AI 令牌不写入 URL、Cookie、`localStorage` 或 `sessionStorage`，只发送到访客选定的模型服务商；第三方 API 的可用性、跨域策略和费用由服务商及令牌持有人决定。未命中预置存档且没有连接 AI 时，请求会失败关闭，不会伪造模型结果。
 
 </details>
 
