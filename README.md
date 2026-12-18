@@ -6,7 +6,7 @@
 
 `中文静态网页` · `五幕调查` · `七种状态结局` · `243 条选择路径` · `完全离线可玩`
 
-![潮痕协议游戏首页](assets/screenshots/home.png)
+![潮痕协议首页：调查入口与核心介绍](assets/screenshots/home-showcase.png)
 
 ## 雾港正在等待你的判断
 
@@ -51,9 +51,9 @@
 
 视频包含完整五幕、资源变化、终局假设、状态结局与预置案卷，**含完整流程和结局剧透**。无需外部视频平台。
 
-| 开始调查 | 调查结算 |
-| --- | --- |
-| ![潮痕协议游戏首页](assets/screenshots/home.png) | ![五幕调查与证据判断结算](assets/screenshots/result.png) |
+![五幕调查结算：状态结局、资源轨迹与证据判断](assets/screenshots/result-showcase.png)
+
+以上两张图片均为当前静态版的浏览器实机截图，统一为 1200 × 1040；结算图来自 `CABAB` 路径，含终局剧透。
 
 ## 开始调查
 
